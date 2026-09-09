@@ -18,6 +18,8 @@ from modules.subjects.controller import router as subjects_controller
 from modules.user_auth.controller import router as auth_controller
 import models  # Import all models to ensure SQLAlchemy mappers are registered
 
+import utils.transport
+import utils.session
 ### Database initialization
 @asynccontextmanager
 async def lifespan(app: FastAPI):
